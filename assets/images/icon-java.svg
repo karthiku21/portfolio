@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="40" height="40">
+  <defs>
+    <linearGradient id="javaGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD43B"/>
+      <stop offset="100%" style="stop-color:#FFE873"/>
+    </linearGradient>
+    <linearGradient id="javaOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F89820"/>
+      <stop offset="100%" style="stop-color:#FFD43B"/>
+    </linearGradient>
+  </defs>
+  <!-- Coffee cup body -->
+  <path d="M10 16h22v18c0 4-4 8-11 8s-11-4-11-8V16z" fill="url(#javaGold)"/>
+  <!-- Cup handle -->
+  <path d="M32 20h4c3 0 5 2 5 5s-2 5-5 5h-4" stroke="url(#javaOrange)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Steam lines -->
+  <path d="M17 6c0 3 3 3 3 6M21 4c0 4 3 4 3 8M25 6c0 3 3 3 3 6" stroke="url(#javaOrange)" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Java text hint -->
+  <text x="21" y="30" font-family="Arial" font-size="8" font-weight="bold" fill="#1a1a1a" text-anchor="middle">J</text>
+</svg>

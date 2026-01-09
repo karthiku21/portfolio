@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="40" height="40">
+  <defs>
+    <linearGradient id="dbGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD43B"/>
+      <stop offset="100%" style="stop-color:#FFE873"/>
+    </linearGradient>
+    <linearGradient id="dbGoldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F0C419"/>
+      <stop offset="100%" style="stop-color:#FFD43B"/>
+    </linearGradient>
+  </defs>
+  <!-- Database cylinder top -->
+  <ellipse cx="24" cy="10" rx="16" ry="6" fill="url(#dbGold)"/>
+  <!-- Database cylinder body -->
+  <path d="M8 10v28c0 3.3 7.2 6 16 6s16-2.7 16-6V10" fill="url(#dbGoldDark)" opacity="0.8"/>
+  <!-- Middle ring -->
+  <ellipse cx="24" cy="24" rx="16" ry="6" fill="none" stroke="url(#dbGold)" stroke-width="2" opacity="0.6"/>
+  <!-- Bottom ellipse -->
+  <ellipse cx="24" cy="38" rx="16" ry="6" fill="url(#dbGold)" opacity="0.9"/>
+  <!-- Data rows representation -->
+  <line x1="14" y1="16" x2="34" y2="16" stroke="#1a1a1a" stroke-width="1.5" opacity="0.3"/>
+  <line x1="14" y1="20" x2="34" y2="20" stroke="#1a1a1a" stroke-width="1.5" opacity="0.3"/>
+  <line x1="14" y1="30" x2="34" y2="30" stroke="#1a1a1a" stroke-width="1.5" opacity="0.3"/>
+</svg>
